@@ -197,7 +197,7 @@ section{position:relative}
 }
 
 /* ---------- versus ---------- */
-.versus,.teach,.us,.faq{padding:clamp(90px,13vw,180px) var(--pad);max-width:1320px;margin:0 auto}
+.versus,.teach,.us,.res,.faq{padding:clamp(90px,13vw,180px) var(--pad);max-width:1320px;margin:0 auto}
 .vs{display:grid;grid-template-columns:1fr 1fr;gap:18px;margin-top:54px}
 .col{border-radius:28px;padding:clamp(22px,3.2vw,44px);position:relative;overflow:hidden}
 .col h3{font:500 12px/1 var(--mono);letter-spacing:.14em;text-transform:uppercase;margin-bottom:26px}
@@ -229,6 +229,14 @@ section{position:relative}
 .card h3{font:700 clamp(22px,1.9vw,28px)/1.06 var(--display);letter-spacing:-.03em;margin:26px 0 12px}
 .card p{color:var(--dim);font-size:15px;line-height:1.5}
 .teach-note{font:900 clamp(21px,2.7vw,40px)/1.16 var(--accent);letter-spacing:-.075em;color:var(--bone);margin-top:58px;max-width:34ch}
+.res .big{max-width:20ch}
+.res-lede{color:var(--dim);font-size:clamp(16px,1.4vw,19px);line-height:1.5;max-width:52ch;margin-top:26px}
+.cards-3{grid-template-columns:repeat(3,1fr)}
+a.card{text-decoration:none;color:inherit}
+a.card:focus-visible{outline:2px solid var(--amber);outline-offset:3px}
+.res-note{margin-top:28px;font:400 12px/1.5 var(--mono);letter-spacing:.06em;color:var(--faint)}
+.res-note a{color:var(--dim);text-decoration:none}
+.res-note a:hover{color:var(--amber)}
 @media (max-width:1040px){.cards{grid-template-columns:1fr 1fr}}
 @media (max-width:560px){.cards{grid-template-columns:1fr}.card{min-height:0}.card svg{margin-bottom:6px}}
 

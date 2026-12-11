@@ -1,6 +1,6 @@
-# Singularity site: notes for Claude
+# KC Billions site: notes for Claude
 
-The public site for Singularity, by Shivam Meet and Aden Gomes. It teaches founders AI-enabled distribution. Live at https://crossed-the-singularity.vercel.app. Either founder may be the person you are working with.
+The public site for KC Billions (called Singularity until 11 Dec 2026), by Shivam Meet and Aden Gomes. It teaches founders AI-enabled distribution. Live at https://kc-billions.vercel.app. Either founder may be the person you are working with.
 
 **This repo is public.** Never commit tokens, `.env` files, enquiry data, or internal plans here.
 
@@ -8,7 +8,7 @@ The public site for Singularity, by Shivam Meet and Aden Gomes. It teaches found
 
 Static, no build step: `index.html`, `styles.css`, `app.js`. One serverless function, `api/inquire.js`, saves the contact form to a private Vercel Blob store.
 
-Page order: black-hole scroll intro, memo, node map (`#map`), what we teach, founder cards, FAQ (`#faq`), contact form (`#cross`).
+Page order: black-hole scroll intro, memo, node map (`#map`), what we teach, founder cards, resources (`#resources`, cards link to KC Founder Files at https://kc-founder-files.vercel.app), FAQ (`#faq`), contact form (`#cross`).
 
 - **Node map:** the `graph()` function in `app.js`. Canvas 2D, driven by scroll. 617 dots start grey and light up across 5 stages. The counter, bar, legend and the "See where you started" button all read from it.
 - **Fonts:** main face is the Apple system stack (`--display`, `--body`). Accent face is Doto (`--accent`), tuned with tight negative letter and word spacing. Caveat (`--hand`) is only for the footer doodles.

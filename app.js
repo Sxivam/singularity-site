@@ -376,7 +376,7 @@
 
   /* ---------- reveals, counters, glow ---------- */
   (function reveal() {
-    const els = $$('.tag,.big,.vs .col,.vs li,.card,.teach-note,.person,.qa details,.cross-copy>*,.pane').filter(e => !e.closest('.map,.memo'));
+    const els = $$('.tag,.big,.res-lede,.vs .col,.vs li,.card,.teach-note,.person,.qa details,.cross-copy>*,.pane').filter(e => !e.closest('.map,.memo'));
     els.forEach(e => { e.classList.add('rv'); const sib = [...e.parentElement.children].filter(s => s.tagName === e.tagName); e.style.setProperty('--d', Math.min(.6, sib.indexOf(e) * .08) + 's'); });
     const count = dd => {
       const to = +dd.dataset.count, dec = +(dd.dataset.dec || 1), suf = dd.dataset.suffix || ''; if (still) return;

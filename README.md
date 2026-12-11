@@ -1,6 +1,6 @@
-# Singularity site
+# KC Billions site
 
-The public site for Singularity. Live at https://crossed-the-singularity.vercel.app
+The public site for KC Billions (formerly Singularity). Live at https://kc-billions.vercel.app
 
 ## Work on it
 
